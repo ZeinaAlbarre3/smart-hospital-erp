@@ -1,0 +1,7 @@
+odoo-source/
+odoo-19.0/
+*.zip
+*.tar.gz
+*.pyc
+pycache/
+.env
